@@ -5,10 +5,10 @@ E-commerce REST API (Spring Boot) with JWT authentication, product catalog, cart
 ## Diagrams
 
 - Database Diagram  
-  ![DB Diagram](./docs/diagrams/DataBase-diagram.png)
+  ![DB Diagram](./docs/diagrams/DataBase-Diagram.png)
 
 - Entity Diagram  
-  ![Entities Diagram](./docs/diagrams/entities-diagram.png)
+  ![Entities Diagram](./docs/diagrams/Entities-Diagram.png)
 
 ## Technologies
 
